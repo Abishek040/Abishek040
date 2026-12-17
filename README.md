@@ -350,6 +350,35 @@ Wearable embedded assistive device for real-time obstacle and object detection �
 
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🖥️ MR. ARES — Personal Desk Companion
+
+**ESP32-powered smart desk companion with an Android application**
+
+A connected desk device featuring a TFT user interface, six-button navigation, Wi-Fi connectivity and a buzzer alert system. Its Android companion app supports device pairing, notification forwarding, incoming call alerts, and event/reminder management.
+
+**Hardware:** ESP32 DevKit V1 · ST7735 TFT Display · 6 Push Buttons · Active Buzzer · BC547 NPN Transistor
+
+**Firmware:** Arduino C++ · ESP32 Wi-Fi · Local HTTP API · QR/PIN Pairing
+
+**Mobile App:** Flutter · Dart · Android
+
+**Key Features:** Live clock and date · Daily thought · Calendar · Event countdown · Phone notifications · Incoming call alerts · Buzzer feedback
+
+![Status](https://img.shields.io/badge/status-working%20prototype-8B5CF6?style=flat-square)
+![Firmware](https://img.shields.io/badge/firmware-v1.3.0-0E7490?style=flat-square)
+![Android](https://img.shields.io/badge/Android%20App-v1.0.0-22C55E?style=flat-square)
+
+<a href="https://github.com/Abishek040/Mr-ARES"><img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Abishek040/Mr-ARES/releases/download/v1.0.0/Mr.ARES.apk"><img src="https://img.shields.io/badge/Download%20APK-22C55E?style=flat-square&logo=android&logoColor=white"/></a>
+
+</td>
+<td width="50%" valign="top">
+
+</td>
+</tr>
 </table>
 
 <br/>
