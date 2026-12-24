@@ -245,22 +245,28 @@ Computer-vision pipeline for detecting aquatic waste using **YOLOv8**, with **Op
 <td width="50%" valign="top">
 
 ### 🗳️ Fingerprint Voting System
+
 **Biometric secure-voting prototype**
 
 Fingerprint-authenticated voting terminal that prevents duplicate votes, with LCD, buzzer, and LED status indicators.
 
 **Hardware:** Arduino UNO · fingerprint sensor · I2C LCD · buzzer · LEDs
+
 **Software:** Embedded C (Arduino IDE)
+
 **Testing:** Validated match/reject accuracy and duplicate-vote lockout across repeated test cycles
 
 ![Status](https://img.shields.io/badge/status-completed%20prototype-06B6D4?style=flat-square)
 
-<a href="https://github.com/Abishek040/Biometric-Fingerprint-Voting-System-Arduino-Based-Secure-Voting"><img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Abishek040/Biometric-Fingerprint-Voting-System-Arduino-Based-Secure-Voting">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
+</a>
 
 </td>
 </tr>
+
 <tr>
-<td width="50%" valign="top">
+<td colspan="2" width="100%" valign="top">
 
 ### 🌊 Aquatic Waste Navigation System
 
@@ -271,6 +277,7 @@ Computer-vision-based navigation system designed for an aquatic cleaning boat. U
 **Software:** Python · YOLOv8 · OpenCV · Computer Vision
 
 **Key Features:**
+
 - AI-based floating waste detection
 - Target selection and tracking
 - Automatic target alignment and approach
@@ -284,30 +291,34 @@ Computer-vision-based navigation system designed for an aquatic cleaning boat. U
 </a>
 
 </td>
-<td width="50%" valign="top">
-
-</td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
 ### 💡 LiFi Data Transfer System
+
 **Visible-light communication link**
 
 Light-based wireless data transmission using a smartphone torch (Morse code) as transmitter and an LDR + Arduino Nano as receiver.
 
 **Hardware:** Arduino Nano · LDR sensor · buck converter
+
 **Software:** Embedded C (Arduino IDE)
+
 **Testing:** Verified data integrity and transmission reliability across distance and ambient-light interference
 
 ![Status](https://img.shields.io/badge/status-completed%20prototype-06B6D4?style=flat-square)
 
-<a href="https://github.com/Abishek040/Lifi_Data_Transfer_System"><img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Abishek040/Lifi_Data_Transfer_System">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 🛠️ TechDudes
+
 **Engineering studio**
 
 Web presence for TechDudes, the technology services studio I founded — client hardware-firmware engineering, PCB design, prototyping, and technical delivery.
@@ -316,15 +327,21 @@ Web presence for TechDudes, the technology services studio I founded — client 
 
 ![Status](https://img.shields.io/badge/status-live-22C55E?style=flat-square)
 
-<a href="https://github.com/Abishek040/techdudes"><img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://techdudes.in"><img src="https://img.shields.io/badge/Visit%20Site-0891B2?style=flat-square&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/Abishek040/techdudes">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<a href="https://techdudes.in">
+<img src="https://img.shields.io/badge/Visit%20Site-0891B2?style=flat-square&logo=vercel&logoColor=white"/>
+</a>
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
 ### 🧠 TechQuest
+
 **Quiz platform — early prototype**
 
 Web-based quiz platform, currently at the login/landing-page stage.
@@ -333,18 +350,23 @@ Web-based quiz platform, currently at the login/landing-page stage.
 
 ![Status](https://img.shields.io/badge/status-work%20in%20progress-F59E0B?style=flat-square)
 
-<a href="https://github.com/Abishek040/techquest"><img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
+<a href="https://github.com/Abishek040/techquest">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
 
 ### 👓 AI-Powered Smart Glass
+
 **for Visually Impaired Users**
 
 Wearable embedded assistive device for real-time obstacle and object detection — ESP32-CAM video capture, YOLO-based object detection, ultrasonic distance sensing, and audio feedback via DFPlayer Mini.
 
 **Hardware:** ESP32-CAM · Arduino Nano · Ultrasonic Sensor · DFPlayer Mini
+
 **Software:** Embedded C · Python · YOLO / OpenCV
+
 **Testing:** Bench-tested detection accuracy and sensor response across distances/lighting; validated audio feedback latency
 
 ![Status](https://img.shields.io/badge/status-working%20prototype-8B5CF6?style=flat-square)
@@ -353,6 +375,7 @@ Wearable embedded assistive device for real-time obstacle and object detection �
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -374,8 +397,12 @@ A connected desk device featuring a TFT user interface, six-button navigation, W
 ![Firmware](https://img.shields.io/badge/firmware-v1.3.0-0E7490?style=flat-square)
 ![Android](https://img.shields.io/badge/Android%20App-v1.0.0-22C55E?style=flat-square)
 
-<a href="https://github.com/Abishek040/Mr-ARES"><img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
-<a href="https://github.com/Abishek040/Mr-ARES/releases/download/v1.0.0/Mr.ARES.apk"><img src="https://img.shields.io/badge/Download%20APK-22C55E?style=flat-square&logo=android&logoColor=white"/></a>
+<a href="https://github.com/Abishek040/Mr-ARES">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/Abishek040/Mr-ARES/releases/download/v1.0.0/Mr.ARES.apk">
+<img src="https://img.shields.io/badge/Download%20APK-22C55E?style=flat-square&logo=android&logoColor=white"/>
+</a>
 
 </td>
 <td width="50%" valign="top">
@@ -432,6 +459,7 @@ A connected desk device featuring a TFT user interface, six-button navigation, W
 <td width="100%">
 
 **Founder & Director — TechDudes Engineering Projects**
+
 *2025 – Present*
 
 Engineered end-to-end hardware-firmware product solutions for client projects — requirements analysis, circuit/PCB design, firmware development, prototyping, and functional testing. Performed hardware debugging and iterative testing on embedded prototypes prior to delivery, applying root-cause analysis to resolve design issues. Coordinated technical scoping and delivery across multiple concurrent hardware and embedded systems projects for small-business clients in Tamil Nadu.
@@ -442,6 +470,7 @@ Engineered end-to-end hardware-firmware product solutions for client projects �
 <td width="100%">
 
 **Intern — AI & IoT Domain, LearnLike**
+
 *2026*
 
 Worked on IoT device integration and embedded hardware-software architecture — sensor interfacing, firmware behavior, and connected device testing. Supported AI-based automation tasks on embedded platforms, contributing to functional testing and validation of prototype hardware.
@@ -455,6 +484,7 @@ Worked on IoT device integration and embedded hardware-software architecture —
 ## 🎓 Education
 
 **B.E. Electronics & Communication Engineering**
+
 Ramco Institute of Technology, Rajapalayam, Tamil Nadu — 2023 – 2027
 
 Relevant coursework: Embedded Systems · Microprocessors & Microcontrollers · Digital Signal Processing · IoT · VLSI Design · Electronic Devices & Circuits · Digital Electronics
