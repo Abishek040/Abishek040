@@ -237,7 +237,7 @@ Computer-vision pipeline for detecting aquatic waste using **YOLOv8**, with **Op
 
 ![Status](https://img.shields.io/badge/status-completed%20project-06B6D4?style=flat-square)
 
-<a href="https://github.com/Abishek040/AQUATIC-WASTE-YOLOV8">
+<a href="https://github.com/Abishek040/Aquatic-Waste-Detection-YOLOv8">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
 
