@@ -1,4 +1,4 @@
-<div align="center">
+ <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0E7490,100:22D3EE&height=220&section=header&text=Abishek%20A&fontSize=64&fontColor=E0F7FF&fontAlignY=38&desc=Electronics%20Engineer%20%7C%20Embedded%20Systems%20%7C%20PCB%20Design&descAlignY=60&descSize=18" width="100%"/>
 
@@ -30,25 +30,14 @@
 
 <br/>
 
-<!-- ============================================================
-     ANIMATED ENGINEERING DIVIDER
-     ============================================================ -->
-
 <div align="center">
 
-<img
-  src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif"
-  width="90%"
-  alt="Animated engineering divider"
-/>
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="90%" alt="Animated engineering divider"/>
 
 </div>
 
 <br/>
 
-<!-- ============================================================
-     ENGINEERING IDENTITY
-     ============================================================ -->
 <div align="center">
 
 ## ⚙️ Hardware → Firmware → Testing
@@ -61,9 +50,6 @@
 
 <br/>
 
-<!-- ============================================================
-     ABOUT ME
-     ============================================================ -->
 ## 🧠 About Me
 
 I'm an Electronics & Communication Engineering student at **Ramco Institute of Technology** (2023–2027), building toward a career in **embedded systems, PCB design, and hardware development for electronics manufacturing and product engineering environments**.
@@ -74,9 +60,6 @@ I run **[TechDudes](https://techdudes.in)** as Founder & Director, delivering en
 
 <br/>
 
-<!-- ============================================================
-     ENGINEERING FOCUS
-     ============================================================ -->
 ## 🎯 Engineering Focus
 
 <table>
@@ -126,9 +109,6 @@ ESP32-CAM · YOLO / OpenCV — used specifically in one assistive-hardware proje
 
 <br/>
 
-<!-- ============================================================
-     TECH STACK
-     ============================================================ -->
 ## 🛠️ Tech Stack
 
 **Languages**
@@ -190,9 +170,6 @@ ESP32-CAM · YOLO / OpenCV — used specifically in one assistive-hardware proje
 
 <br/><br/>
 
-<!-- ============================================================
-     SKILL MATURITY
-     ============================================================ -->
 ## 📊 Skill Maturity
 
 <table>
@@ -242,9 +219,6 @@ ESP32-CAM · YOLO / OpenCV — used specifically in one assistive-hardware proje
 
 <br/>
 
-<!-- ============================================================
-     FEATURED PROJECTS
-     ============================================================ -->
 ## 🚀 Featured Projects
 
 <table>
@@ -263,14 +237,34 @@ Computer-vision pipeline for detecting aquatic waste using **YOLOv8**, with **Op
 
 ![Status](https://img.shields.io/badge/status-completed%20project-06B6D4?style=flat-square)
 
-<a href="https://github.com/Abishek040/Aquatic-Waste-Detection-YOLOv8">
+<a href="https://github.com/Abishek040/AQUATIC-WASTE-YOLOV8">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
-```html
+
+</td>
+<td width="50%" valign="top">
+
+### 🗳️ Fingerprint Voting System
+**Biometric secure-voting prototype**
+
+Fingerprint-authenticated voting terminal that prevents duplicate votes, with LCD, buzzer, and LED status indicators.
+
+**Hardware:** Arduino UNO · fingerprint sensor · I2C LCD · buzzer · LEDs
+**Software:** Embedded C (Arduino IDE)
+**Testing:** Validated match/reject accuracy and duplicate-vote lockout across repeated test cycles
+
+![Status](https://img.shields.io/badge/status-completed%20prototype-06B6D4?style=flat-square)
+
+<a href="https://github.com/Abishek040/Biometric-Fingerprint-Voting-System-Arduino-Based-Secure-Voting"><img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
+
+</td>
+</tr>
+
 <tr>
 <td width="50%" valign="top">
 
 ### 🌊 Aquatic Waste Navigation System
+
 **AI-powered autonomous aquatic waste collection navigation**
 
 Computer-vision-based navigation system designed for an aquatic cleaning boat. Uses a custom-trained YOLOv8 model to detect floating waste, select and lock targets, calculate steering corrections, approach targets and control conveyor-based collection logic.
@@ -297,26 +291,7 @@ Computer-vision-based navigation system designed for an aquatic cleaning boat. U
 
 </td>
 </tr>
-```
 
-</td>
-<td width="50%" valign="top">
-
-### 🗳️ Fingerprint Voting System
-**Biometric secure-voting prototype**
-
-Fingerprint-authenticated voting terminal that prevents duplicate votes, with LCD, buzzer, and LED status indicators.
-
-**Hardware:** Arduino UNO · fingerprint sensor · I2C LCD · buzzer · LEDs
-**Software:** Embedded C (Arduino IDE)
-**Testing:** Validated match/reject accuracy and duplicate-vote lockout across repeated test cycles
-
-![Status](https://img.shields.io/badge/status-completed%20prototype-06B6D4?style=flat-square)
-
-<a href="https://github.com/Abishek040/Biometric-Fingerprint-Voting-System-Arduino-Based-Secure-Voting"><img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/></a>
-
-</td>
-</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -350,6 +325,7 @@ Web presence for TechDudes, the technology services studio I founded — client 
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -382,6 +358,7 @@ Wearable embedded assistive device for real-time obstacle and object detection �
 
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
 
@@ -415,9 +392,6 @@ A connected desk device featuring a TFT user interface, six-button navigation, W
 
 <br/>
 
-<!-- ============================================================
-     PROJECT TECHNOLOGY MAP
-     ============================================================ -->
 ## 🧩 Project Technology Map
 
 ```text
@@ -447,9 +421,6 @@ A connected desk device featuring a TFT user interface, six-button navigation, W
 
 <br/>
 
-<!-- ============================================================
-     ENGINEERING WORKFLOW
-     ============================================================ -->
 ## ⚙️ Engineering Workflow
 
 <div align="center">
@@ -460,9 +431,6 @@ A connected desk device featuring a TFT user interface, six-button navigation, W
 
 <br/>
 
-<!-- ============================================================
-     EXPERIENCE
-     ============================================================ -->
 ## 💼 Experience
 
 <table>
@@ -490,9 +458,6 @@ Worked on IoT device integration and embedded hardware-software architecture —
 
 <br/>
 
-<!-- ============================================================
-     EDUCATION
-     ============================================================ -->
 ## 🎓 Education
 
 **B.E. Electronics & Communication Engineering**
@@ -502,9 +467,6 @@ Relevant coursework: Embedded Systems · Microprocessors & Microcontrollers · D
 
 <br/>
 
-<!-- ============================================================
-     CERTIFICATIONS
-     ============================================================ -->
 ## 📜 Certifications
 
 <table>
@@ -518,9 +480,6 @@ Relevant coursework: Embedded Systems · Microprocessors & Microcontrollers · D
 
 <br/>
 
-<!-- ============================================================
-     HACKATHONS
-     ============================================================ -->
 ## 🏁 Hackathons
 
 - **Smart India Hackathon (SIH)** — National-Level (2024–2025)
@@ -529,9 +488,6 @@ Relevant coursework: Embedded Systems · Microprocessors & Microcontrollers · D
 
 <br/>
 
-<!-- ============================================================
-     CAREER DIRECTION
-     ============================================================ -->
 ## 🧭 Career Direction
 
 <div align="center">
@@ -544,9 +500,6 @@ Relevant coursework: Embedded Systems · Microprocessors & Microcontrollers · D
 
 <br/>
 
-<!-- ============================================================
-     GITHUB ANALYTICS
-     ============================================================ -->
 ## 📈 GitHub Analytics
 
 <div align="center">
@@ -566,19 +519,13 @@ Relevant coursework: Embedded Systems · Microprocessors & Microcontrollers · D
 </div>
 <br/>
 
-<!-- ============================================================
-     ENGINEERING INTERESTS
-     ============================================================ -->
 ## ⚡ Beyond the Repos
 
 **I enjoy:** building physical prototypes, debugging hardware until it actually works, and taking a project from schematic to something you can hold.
+
 **Interested in:** electronics, embedded systems, semiconductor technology, and where hardware meets intelligent software.
 
 <br/>
-
-<!-- ============================================================
-     ENGINEERING QUOTE
-     ============================================================ -->
 
 <div align="center">
 
@@ -590,25 +537,14 @@ Relevant coursework: Embedded Systems · Microprocessors & Microcontrollers · D
 
 <br/>
 
-<!-- ============================================================
-     CODING / COMPUTER GIF
-     ============================================================ -->
-
 <div align="center">
 
-<img
-  src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"
-  width="450"
-  alt="Computer coding animation"
-/>
+<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="450" alt="Computer coding animation"/>
 
 </div>
 
 <br/>
 
-<!-- ============================================================
-     CONTACT
-     ============================================================ -->
 ## 📬 Connect
 
 <div align="center">
