@@ -263,9 +263,41 @@ Computer-vision pipeline for detecting aquatic waste using **YOLOv8**, with **Op
 
 ![Status](https://img.shields.io/badge/status-completed%20project-06B6D4?style=flat-square)
 
-<a href="https://github.com/Abishek040/AQUATIC-WASTE-YOLOV8">
+<a href="https://github.com/Abishek040/Aquatic-Waste-Detection-YOLOv8">
 <img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
+```html
+<tr>
+<td width="50%" valign="top">
+
+### 🌊 Aquatic Waste Navigation System
+**AI-powered autonomous aquatic waste collection navigation**
+
+Computer-vision-based navigation system designed for an aquatic cleaning boat. Uses a custom-trained YOLOv8 model to detect floating waste, select and lock targets, calculate steering corrections, approach targets and control conveyor-based collection logic.
+
+**Software:** Python · YOLOv8 · OpenCV · Computer Vision
+
+**Key Features:**
+- AI-based floating waste detection
+- Target selection and tracking
+- Automatic target alignment and approach
+- Conveyor activation and collection-zone monitoring
+- Automatic target searching and scanning
+
+![Status](https://img.shields.io/badge/status-navigation%20logic%20tested-06B6D4?style=flat-square)
+
+<a href="https://github.com/Abishek040/Aquatic-Waste-Navigation-System">
+<img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white"/>
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+<img src="https://raw.githubusercontent.com/Abishek040/Aquatic-Waste-Navigation-System/main/images/output.png" width="100%" alt="Aquatic Waste Navigation System demonstration"/>
+
+</td>
+</tr>
+```
 
 </td>
 <td width="50%" valign="top">
