@@ -259,7 +259,6 @@ Fingerprint-authenticated voting terminal that prevents duplicate votes, with LC
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
@@ -287,11 +286,8 @@ Computer-vision-based navigation system designed for an aquatic cleaning boat. U
 </td>
 <td width="50%" valign="top">
 
-<img src="https://raw.githubusercontent.com/Abishek040/Aquatic-Waste-Navigation-System/main/images/output.png" width="100%" alt="Aquatic Waste Navigation System demonstration"/>
-
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
@@ -325,7 +321,6 @@ Web presence for TechDudes, the technology services studio I founded — client 
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
@@ -358,7 +353,6 @@ Wearable embedded assistive device for real-time obstacle and object detection �
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
@@ -539,7 +533,11 @@ Relevant coursework: Embedded Systems · Microprocessors & Microcontrollers · D
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif" width="450" alt="Computer coding animation"/>
+<img
+  src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"
+  width="450"
+  alt="Computer coding animation"
+/>
 
 </div>
 
